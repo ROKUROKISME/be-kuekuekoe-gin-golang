@@ -1,0 +1,17 @@
+install go
+install GIN 
+install .env
+install air atau nodemon npm install nodemon
+install GORM(ini ribet), Ent(Lebih mudah), go get -u gorm.io/gorm
+install driver postgres, go get -u gorm.io/driver/postgres, go install -tags 'postgres' github.com/golang-migrate/migrate/v4/cmd/migrate@latest
+
+cara migrasi GROM:
+Khusus GORM
+- go get -u gorm.io/driver/postgres
+- migrate create -ext sql -dir db/migrations -seq create_users_table
+- migrate -path db/migrations -database "postgres://postgres:rokurok@localhost:5432/gin_test?sslmode=disable" up
+
+cara migrasi .ent:
+Kalau universal
+-go run entgo.io/ent/cmd/ent init User (generate migrasi dengan nama User)
+

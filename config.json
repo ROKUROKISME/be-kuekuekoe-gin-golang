@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "gin-clean-architecture"
+  },
+  "web": {
+    "prefork": false,
+    "port": 8081
+  },
+  "log": {
+    "level": 6
+  },
+  "database": {
+    "username": "postgres",
+    "host": "localhost",
+    "password": "rokurok",
+    "port": 5432,
+    "name": "db_kuekuekoe",
+    "sslmode": "disable",
+    "pool": {
+      "idle": 10,
+      "max": 100,
+      "lifetime": 300
+    }
+  },
+  "upload": {
+    "cakes_path": "/uploads/cakes"
+  },
+  "jwt": {
+    "key": "rokurokisme"
+  },
+  "redis": {
+    "user": "rokurok",
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": ""
+  }
+}

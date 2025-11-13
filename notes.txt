@@ -1,0 +1,25 @@
+Entity	Struktur data domain murni
+Model	Struktur data untuk database
+DTO	Struktur data untuk request/response HTTP
+Converter	Jembatan antar struktur (entity ↔ model ↔ dto)
+
+
+HTTP Request
+     ↓
+[ Handler (Delivery Layer) ]
+     ↓
+[ DTO (Request Object) ]
+     ↓
+[ Converter (DTO → Entity) ]
+     ↓
+[ Usecase (Business Logic) ]
+     ↓
+[ Repository (Akses DB pakai Model) ]
+     ↓
+[ Converter (Model → Entity) ]
+     ↓
+[ Usecase → Entity hasil bisnis ]
+     ↓
+[ Converter (Entity → DTO Response) ]
+     ↓
+[ Handler kirim JSON Response ]
